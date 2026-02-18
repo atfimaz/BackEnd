@@ -1,10 +1,8 @@
 import { createContext, useContext, useEffect, useState } from "react";
 import axios from "axios";
 
-// ✅ This is the CONTEXT
 export const AuthContext = createContext(null);
 
-// ✅ This is the PROVIDER component
 const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
